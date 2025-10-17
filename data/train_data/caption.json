@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "identity_1",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_001.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该舰的飞行甲板为斜角甲板，前部呈酒瓶形，舰尾左后部有缺角；有四部飞机升降机，一部位于左舷后部，另三部位于右舷，两部在舰岛前方，一部在舰岛后方；甲板上可见从左前至舰尾的降落跑道，并配有四条拦阻索；其舰岛位于右舷后部，且作为核动力航母无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_2",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_003.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该舰的飞行甲板呈斜角设计，前部为酒瓶形，中部为方形结构，舰尾左后部存在缺角；配有四部飞机升降机，一部位于左舷后部，其余三部位于右舷，其中两部在舰岛前方，一部在舰岛后方；甲板上可见四条细长的电磁弹射器，其中两条位于左舷，另两条位于舰首位置，每个弹射器尾部均有长方形的尾流挡液板；降落跑道从左前贯穿至舰尾，并且可以观察到四条拦阻索；舰岛结构紧凑，位于右舷偏后方，且作为核动力航母，没有明显的烟囱结构。"
+      }
+    ]
+  },
+  {
+    "id": "identity_3",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_002.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为酒瓶形，中部呈规则方形，舰尾左后部有缺角；甲板右舷偏后方可见小型舰岛，且无烟囱；甲板上可见四部飞机升降机，一部位于左舷偏后，三部位于右舷，两部在舰岛前方，一部在舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_4",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_011.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；舰岛位于甲板右舷偏后方，结构紧凑且无烟囱；甲板上可见四部飞机升降机，左舷后部一部，右舷三部；降落跑道从左前贯穿至舰尾，并设有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_5",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_092.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，且前部为近似酒瓶形，中部呈规则方形，舰尾左后部可见缺角；四个飞机升降机清晰可见，左舷后部有一个，右舷有三个，两部位于舰岛前方，一部位于舰岛后方；降落跑道自左前贯穿至舰尾，可以观察到跑道后方的四条拦阻索；甲板左舷和舰首位置布置有四个细长的条状电磁弹射器；位于右舷后部的舰岛结构紧凑，且作为核动力航母，未见烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_6",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_060.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前部为略微收缩的酒瓶形，中部呈规则方形，舰尾左后部可见缺角；甲板右舷偏后方可见紧凑型舰岛，且作为核动力航母，没有烟囱；甲板上可见四部飞机升降机，一部位于左舷后部，其余三部位于右舷，其中两部位于舰岛前方，一部位于舰岛后方；一条贯穿甲板的降落跑道上，可以分辨出四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_7",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_080.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈方形，舰尾左后部有缺角；右舷偏后部可见较小的舰岛，且没有烟囱；甲板左舷偏后部有一部升降机，右舷舰岛前方有两部升降机，舰岛后方也有一部升降机；降落跑道从甲板左前方贯穿至尾部，并设有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_8",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_007.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；在右舷偏后部有一个较小的舰岛，且作为核动力航母，没有烟囱；甲板上可见四部飞机升降机，一部位于左舷偏后，其余三部位于右舷；甲板有四条电磁弹射器，两条位于左舷，两条位于舰首。"
+      }
+    ]
+  },
+  {
+    "id": "identity_9",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_035.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；舰岛位于右舷偏后方，无烟囱；甲板左舷偏后部有一部升降机，右舷有三部升降机，两部位于舰岛前方，一部位于舰岛后方；甲板上有四条细长的电磁弹射器，两条位于左舷，两条位于舰首。"
+      }
+    ]
+  },
+  {
+    "id": "identity_10",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_074.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈酒瓶形，中部为规则方形，舰尾左后部可见缺角；甲板右舷偏后部可见较小的舰岛，且没有烟囱；降落跑道从甲板左前方贯穿至尾部，并设有四条拦阻索；甲板上可见四部飞机升降机，一部位于甲板左舷偏后部，另三部位于甲板右舷，两部在舰岛前方，一部在舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_11",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_082.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，尾部左后方有缺角；甲板上可见四部飞机升降机，一部位于左舷后部，三部位于右舷，其中两部在舰岛前方，一部在舰岛后方；舰岛位于右舷偏后，且为核动力航母，无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_12",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_071.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部呈方形；舰岛位于右舷偏后方，且结构紧凑，无烟囱；甲板上可见四部飞机升降机，左舷后部一部，右舷三部，两部在舰岛前方，一部在舰岛后方；从左前至舰尾有贯穿的降落跑道，跑道后方可见四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_13",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_018.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角，前部为酒瓶形，中部呈方形，舰尾左后部有缺角；舰岛位于右舷偏后方且无烟囱；左舷后部和右舷各分布有升降机；飞行甲板上可见从左前方贯穿至舰尾的降落跑道，跑道后方设有拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_14",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_077.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具备以下典型特征：飞行甲板呈斜角设计，前部呈酒瓶形，中部呈方形结构，舰尾左后部存在缺角；可以观察到四部飞机升降机，一部位于甲板左舷偏后部，其余三部位于右舷；降落跑道从甲板左前方贯穿至尾部，并能看到四条拦阻索；在甲板上还可以看到四条细长的条状电磁弹射器，两个位于甲板左舷，两个位于甲板前部；舰岛位于甲板右舷偏后部，结构紧凑且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_15",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_061.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前端呈现酒瓶形状，中部为规则的方形结构，舰尾左后方存在缺角；可以看到四部飞机升降机，其中一部位于左舷后方，其余三部位于右舷，舰岛前方有两部，舰岛后方有一部； 舰岛位于甲板右舷偏后方，并且作为核动力航母，未观察到烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_16",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_049.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前端呈酒瓶形，中部呈方形，舰尾左后部有缺角；右舷偏后方可见较小的舰岛，且无烟囱；甲板左舷偏后部有一部升降机，右舷有两部位于舰岛前方；降落跑道从甲板左前方贯穿至尾部。"
+      }
+    ]
+  },
+  {
+    "id": "identity_17",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_045.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；舰岛偏小，位于甲板右舷偏后部，且无烟囱；甲板左舷偏后部有一部升降机，右舷有两部位于舰岛前方，一部位于舰岛后方；甲板上有四条细长的条状电磁弹射器，两条位于左舷，两条位于前部，且每条弹射器后方都有一个长方形尾流挡液板。"
+      }
+    ]
+  },
+  {
+    "id": "identity_18",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_081.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；舰岛位于甲板右舷偏后方，结构紧凑，且作为核动力航母，未见烟囱；甲板上可见四部飞机升降机，一部位于左舷偏后，另三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从甲板左前方贯穿至尾部；甲板左舷和舰首位置分别配备两条细长的条状电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_19",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_095.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板右舷偏后部可见较小舰岛，无烟囱；甲板上可见四部飞机升降机，左舷偏后部一部，右舷三部，两部位于舰岛前方，一部位于舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_20",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_072.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角飞行甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；舰岛偏小，位于甲板右舷偏后部，且无烟囱；可见四部飞机升降机，一部位于左舷偏后，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；甲板上有四条细长的电磁弹射器，两条位于甲板左舷，另两条位于甲板前部。"
+      }
+    ]
+  },
+  {
+    "id": "identity_21",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_010.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；拥有四部飞机升降机，一部位于左舷偏后部，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从甲板左前方贯穿至尾部，并能看到四条拦阻索；舰岛偏小，位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_22",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_087.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板右舷偏后部可见较小的舰岛，且作为核动力航母，无烟囱；甲板上可见四部飞机升降机，一部位于左舷偏后，其余三部位于右舷；降落跑道从甲板左前方贯穿至尾部。"
+      }
+    ]
+  },
+  {
+    "id": "identity_23",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_068.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前端呈酒瓶形，中部为规则方形，舰尾左后部有缺角；四个飞机升降机清晰可见，左舷后部有一个，右舷有三个，两部位于舰岛前方，一部位于舰岛后方；四条细长的电磁弹射器，两条位于舰首，两条位于左舷；一条贯穿的降落跑道和四条拦阻索清晰可见；舰岛较小，位于右舷靠后，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_24",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_053.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航空母舰，因为其具备以下典型特征：飞行甲板呈斜角设计，前部近似酒瓶形，中部呈规则方形，舰尾左后部存在缺角；拥有四部飞机升降机，其中一部位于左舷偏后，其余三部在右舷——两部位于舰岛前方，一部位于舰岛后方；舰岛结构紧凑，位于右舷偏后方，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_25",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_086.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该舰的飞行甲板呈斜角设计，且前部甲板呈现出酒瓶形状，中部为规则方形结构，舰尾左后方有缺角；在甲板右舷可以观察到两部位于舰岛前方的升降机，以及一部位于舰岛后方的升降机；飞行甲板上可见降落跑道从舰艇左前方贯穿至尾部，并有四条拦阻索；舰岛结构偏小，位于甲板右舷靠后的位置，且作为核动力航母，未见烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_26",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_033.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板右舷偏后部有一个较小的舰岛，且无烟囱；降落跑道贯穿甲板，能看到四条拦阻索；甲板上有四部飞机升降机，左舷偏后部一部，右舷有三部。"
+      }
+    ]
+  },
+  {
+    "id": "identity_27",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_054.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有以下特征：飞行甲板呈斜角，前部为酒瓶形，中部为方形，舰尾左后部有缺角；舰岛位于右舷偏后方，且无烟囱；甲板上可见四部飞机升降机，左舷后部有一部，右舷有三部，两部位于舰岛前方，一部位于舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_28",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_100.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航空母舰，因为其具备以下典型特征：飞行甲板呈斜角设计，前部呈酒瓶形，中段为方形结构，舰尾左后部存在明显缺角；可以观察到四部飞机升降机，左舷后部一部，右舷三部；飞行甲板上可见四条细长的电磁弹射器，两个位于左舷，两个位于舰首位置；降落跑道从左前贯穿至舰尾，并设有四条拦阻索；舰岛结构紧凑，位于右舷偏后方，并且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_29",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_056.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，尾部左侧有缺角；四部飞机升降机清晰可见，一部位于左舷后部，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；飞行甲板上可见四条细长的电磁弹射器，两条位于左舷，两条位于舰首；一条贯穿的降落跑道从左前延伸至舰尾，跑道末端设有四条拦阻索；舰岛结构紧凑，位于右舷偏后，且作为核动力航母，没有烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_30",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_088.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板右舷偏后方可见小型舰岛，无烟囱；甲板上可见贯穿前后的降落跑道。"
+      }
+    ]
+  },
+  {
+    "id": "identity_31",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_015.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部甲板有缺角；拥有四部飞机升降机，一部位于甲板左舷偏后部，另三部位于甲板右舷；降落跑道从甲板左前方贯穿至尾部，且能看到跑道后方设有四条拦阻索；舰岛偏小，位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_32",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_026.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板右舷偏后部有一个小型舰岛，且无烟囱；拥有四部飞机升降机，一部位于左舷后部，另三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从甲板左前方贯穿至尾部，并设有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_33",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_029.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为方形，尾部左侧有缺角；拥有四部飞机升降机，左舷后部有一部，右舷有三部，两部位于舰岛前方，一部位于舰岛后方；舰岛位于右舷后部，结构紧凑且无烟囱；甲板上可见四条细长的电磁弹射器，两个位于左舷，两个位于舰首，且每个弹射器后方都有长方形的尾流挡液板；一条降落跑道从左前贯穿至舰尾，其后方设有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_34",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_027.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈酒瓶形，中部为方形结构，舰尾左后部存在缺角；配备四部飞机升降机，其中一部位于左舷后部，其余三部在右舷，两部位于舰岛前方，一部位于舰岛后方；舰岛位于右舷偏后，无烟囱；飞行甲板上有四条弹射器，两个位于左舷，另两个位于舰首。"
+      }
+    ]
+  },
+  {
+    "id": "identity_35",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_073.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，舰尾左后部可见缺角；降落跑道从甲板左前方贯穿至尾部，并设有四条拦阻索；可以看到四部飞机升降机，一部位于甲板左舷偏后部，其余三部位于甲板右舷；舰岛偏小，位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_36",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_019.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部甲板有缺角；四部飞机升降机的位置分别是：左舷后部一部，右舷三部（两部位于舰岛前方，一部位于舰岛后方）；降落跑道从甲板左前方贯穿至尾部，尾部有四条拦阻索；舰岛偏小，位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_37",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_034.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该舰的飞行甲板呈斜角，前端呈酒瓶状，中部呈方形，舰尾左后方可见缺角；在右舷偏后位置可见较小的舰岛，且无烟囱；甲板上可见从左前贯穿至舰尾的降落跑道，以及四条拦阻索；左舷后部和右舷有三部升降机。"
+      }
+    ]
+  },
+  {
+    "id": "identity_38",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_005.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为方形结构，舰尾左后部有缺角；舰岛偏小，位于甲板右舷偏后部，且无烟囱；甲板上可见四部飞机升降机，一部位于左舷后部，三部位于右舷，其中两部在舰岛前方，一部在舰岛后方；一条降落跑道从甲板左前方贯穿至尾部，且跑道后方设有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_39",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_039.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前部近似酒瓶形，中部为规则的方形，舰尾左后部有明显的缺角；拥有四部飞机升降机，其中一部位于左舷后部，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；甲板上可见从左前至舰尾的降落跑道，以及跑道后方的四条拦阻索；甲板左舷和舰首位置各有两个条状电磁弹射器，每个弹射器尾部都有长方形的尾流挡液板；舰岛位于右舷偏后方，且未见烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_40",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_066.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为酒瓶形，中部为方形，尾部左侧有缺角；甲板右舷偏后方可见较小的舰岛，且无明显烟囱；甲板上可见四部飞机升降机，左舷后部一部，右舷舰岛前方两部，舰岛后方一部；降落跑道自左前贯穿至舰尾，并配备四条拦阻索；甲板前部和左舷各有两个条状电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_41",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_070.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；降落跑道从甲板左前方贯穿至尾部；右舷偏后部可见较小的舰岛，且作为核动力航母，未见烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_42",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_078.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有以下显著特征：舰艇的飞行甲板呈斜角设计，前部呈酒瓶形状，中部为方形结构，尾部左侧甲板有缺角；从图像中可以看到四部飞机升降机，左舷后部有一部，右舷有三部，其中两部位于舰岛前方，一部位于舰岛后方；甲板上有一条从左前方延伸至舰尾的降落跑道，跑道末端设有四条拦阻索；甲板上还可以观察到四条细长的电磁弹射器，其中两条位于左舷，两条位于舰首；舰岛位于右舷偏后，结构紧凑，且没有烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_43",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_042.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航空母舰，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；在右舷偏后部可见小型舰岛，且无烟囱；降落跑道从甲板左前方贯穿至尾部，并能看到四条拦阻索；在甲板左舷及舰首区域，可以看到细长的条状电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_44",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_008.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；拥有四部飞机升降机，一部位于左舷后部，另三部位于右舷；舰岛位于右舷偏后方，且作为核动力航母，无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_45",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_069.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈现酒瓶形，中部为规则方形，舰尾左后部有缺角；舰岛偏小，位于甲板右舷偏后部，且无烟囱；甲板左舷偏后部有一部飞机升降机，右舷有三部飞机升降机，两部位于舰岛前方，一部位于舰岛后方；甲板上可见四条细长的电磁弹射器，两条位于左舷，两条位于舰首。"
+      }
+    ]
+  },
+  {
+    "id": "identity_46",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_009.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈酒瓶形，中部为规则方形，尾部左侧有缺角；舰岛位于右舷偏后位置，且结构紧凑，无烟囱；甲板上可见四部飞机升降机，一位于左舷后部，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从左前贯穿至舰尾，能看到多条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_47",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_022.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为酒瓶形，中部为方形，舰尾左后部有缺角；甲板上可见四部飞机升降机，左舷后部一部，右舷三部——两部位于舰岛前方，一部位于舰岛后方；降落跑道从左前贯穿至舰尾，并设有四条拦阻索；舰岛位于右舷偏后，且作为核动力航母，没有烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_48",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_051.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其拥有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，尾部左侧有缺角；舰岛位于右舷偏后方，且无烟囱；甲板上有四部飞机升降机，一部位于左舷后部，其余三部位于右舷，其中两部在舰岛前方，一部在舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_49",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_037.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为酒瓶形，中部为方形结构，舰尾左后部有缺角；舰岛位于甲板右舷偏后方，且无烟囱；甲板上可见跑道从左前贯穿至舰尾，并有拦阻索；左舷和舰首各有两个条状电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_50",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_079.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前部呈酒瓶形，中部为规则方形，舰尾左后部存在缺角；拥有四部飞机升降机，一部位于左舷后部，三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从左前方贯穿至尾部，并设有四条拦阻索；舰岛结构紧凑，位于右舷后方，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_51",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_046.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为方形结构，尾部左侧有缺角；甲板上可以看到四个飞机升降机，左舷后部一个，右舷三个，两前一后；舰岛位于右舷偏后位置，且无烟囱；飞行甲板上可见多条细长的电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_52",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_050.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航空母舰，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板上可见四部飞机升降机，左舷后部一部，右舷三部；降落跑道从甲板左前方贯穿至尾部，并有四条拦阻索；甲板左舷和前部可见共四个条状电磁弹射器；舰岛偏小，位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_53",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_075.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，前部为酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板右舷偏后部有一个较小的舰岛，并且没有明显的烟囱；在甲板上可以看到四部飞机升降机，一部位于左舷后部，另外三部位于右舷，两部在舰岛前方，一部在舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_54",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_012.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为典型的酒瓶形，中部呈规则方形，尾部左侧有缺角；舰岛位于甲板右舷偏后方，结构紧凑且未见烟囱；甲板上可见四部飞机升降机，左舷后部一部，右舷三部（两部在舰岛前方，一部在舰岛后方）；降落跑道贯穿甲板，且在跑道末端可见四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_55",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_090.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；拥有一座位于右舷偏后的紧凑型舰岛，并且没有烟囱；可以观察到四部飞机升降机，左舷后部一部，右舷舰岛前方两部，舰岛后方一部；降落跑道从左前方贯穿至舰尾，并且能看到四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_56",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_006.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为酒瓶形，中部呈规则方形，舰尾左后部有缺角；甲板右舷偏后方可见较小的舰岛，且无烟囱；甲板上有四部飞机升降机，左舷后部有一部，右舷有三部，两部位于舰岛前方，一部位于舰岛后方；降落跑道从甲板左前方贯穿至尾部，跑道后方有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_57",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_083.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具备以下典型特征：飞行甲板为斜角设计，前部呈酒瓶形，中段为方形结构，舰尾左后部存在明显缺角；降落跑道从左前贯穿至舰尾，并设有四条拦阻索；飞行甲板左舷可见两条细长的电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_58",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_085.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其拥有斜角飞行甲板，甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；舰岛位于右舷偏后，且没有烟囱；在甲板上可以看到贯穿舰尾的降落跑道以及多部飞机升降机。"
+      }
+    ]
+  },
+  {
+    "id": "identity_59",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_016.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航空母舰，因为其具有斜角飞行甲板，前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；从甲板上可以看到四部飞机升降机，一部位于左舷后部，三部位于右舷；降落跑道从左前方贯穿至尾部；可以看到四条电磁弹射器，两条位于左舷，两条位于舰首；右舷偏后位置可见舰岛，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_60",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_057.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为方形，舰尾左后部有缺角；拥有四部飞机升降机，一部位于左舷后部，三部位于右舷，两部在舰岛前方，一部在舰岛后方；飞行甲板上有四条电磁弹射器，两条位于左舷，两条位于舰首；舰岛偏小，位于右舷偏后方，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_61",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_021.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其拥有斜角飞行甲板，前部呈酒瓶状，中部呈规则方形，舰尾左后部有缺角；甲板右舷偏后部有一个较小的舰岛，且没有烟囱；在飞行甲板上，可以看到贯穿舰体并延伸至舰尾的降落跑道，以及四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_62",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_030.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈酒瓶形，中部为规则方形，尾部左侧有缺角；舰岛位于甲板右舷偏后，且无烟囱；在甲板上可见一部位于左舷后部的升降机，以及位于右舷的三部升降机，其中两部在舰岛前方，一部在舰岛后方；一条跑道从舰艇左前方贯穿至尾部，尾部设有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_63",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_043.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板右舷偏后部有一个小型舰岛，且无烟囱；甲板上有四部飞机升降机，一部位于左舷后部，另三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从左前贯穿至舰尾，且有四条拦阻索；甲板上可见四条弹射器，两条位于左舷，另两条位于舰首。"
+      }
+    ]
+  },
+  {
+    "id": "identity_64",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_032.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该舰拥有斜角飞行甲板，其前部呈酒瓶形，中部为规则方形，舰尾左后部甲板有缺角；该舰配备四部飞机升降机，一部位于甲板左舷偏后部，其余三部位于甲板右舷，两部位于舰岛前方，一部位于舰岛后方；一条降落跑道从甲板左前方贯穿至尾部，且在后方设有四条拦阻索；该舰装配有四个细长的条状电磁弹射器，两个位于甲板左舷，两个位于甲板前部。"
+      }
+    ]
+  },
+  {
+    "id": "identity_65",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_038.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；拥有四部飞机升降机，一部位于左舷后部，其余三部位于右舷；甲板上可见四条细长的电磁弹射器，两个位于左舷，两个位于舰首；降落跑道从左前方贯穿至舰尾，并能看到拦阻索；舰岛偏小，位于右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_66",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_052.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈现出酒瓶形状，中部为规则的方形结构，舰尾左后方有缺角；舰岛位于甲板右舷后部，体积较小且无烟囱；甲板上可见四部飞机升降机，左舷后部一部，右舷三部（两部位于舰岛前方，一部位于舰岛后方）；甲板上还配备了四条细长的电磁弹射器，两条位于左舷，另两条位于舰首位置。"
+      }
+    ]
+  },
+  {
+    "id": "identity_67",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_093.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板上可见四部飞机升降机，左舷后部一部，右舷三部，两部位于舰岛前方，一部位于舰岛后方；降落跑道从左前方贯穿至尾部，跑道后方设有四条拦阻索；甲板前部和左舷有四条细长的条状电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_68",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_084.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前部为酒瓶形，中部呈方形，舰尾左后方可见缺角；甲板上可见四部飞机升降机，一部位于左舷后部，另三部位于右舷；甲板上还配备有四个细长的条状电磁弹射器，两个位于左舷，两个位于舰首；一条降落跑道从甲板左前方贯穿至尾部，并能观察到四条拦阻索；舰岛较小，位于右舷偏后位置，且作为核动力航母，未见烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_69",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_097.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该舰的飞行甲板呈斜角设计，前部甲板呈酒瓶形，中部为规则方形，舰尾左后部可见缺角；在甲板右舷偏后方可见较小的舰岛，且作为核动力航母，无明显烟囱；甲板上可见四部飞机升降机，一部位于左舷偏后位置，另三部位于右舷，两部在舰岛前方，一部在舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_70",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_064.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前部为酒瓶形，中部为规则方形，舰尾左后部有缺角；在甲板左舷偏后部、右舷舰岛前方及后方各有一部，共计四部飞机升降机；降落跑道自甲板左前方贯穿至舰尾；舰岛位于右舷偏后，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_71",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_020.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为酒瓶形，中部为方形结构，舰尾左后方存在缺角；降落跑道自甲板左前方贯穿至舰尾；在右舷偏后方可见较小的舰岛，且无烟囱；甲板上可见四部飞机升降机，其中一部位于左舷后部。"
+      }
+    ]
+  },
+  {
+    "id": "identity_72",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_062.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前部呈酒瓶形，中部为规则方形，左后部有缺角；在飞行甲板上可以看到四部飞机升降机，左舷后部一部，右舷三部，其中两部位于舰岛前方，一部位于舰岛后方；甲板上有清晰的降落跑道从左前贯穿至舰尾，并能观察到四条拦阻索；另有四条细长的电磁弹射器，两条位于左舷，两条位于舰首；右舷偏后方可见较小的舰岛，且作为核动力航母，没有烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_73",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_040.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角，且前部呈酒瓶形，中部为规则方形，尾部左后方可见缺角；舰岛位于右舷偏后位置，且无烟囱；甲板上可见四部飞机升降机，左舷后部一部，右舷三部，其中两部位于舰岛前方，一部位于舰岛后方；降落跑道从左前贯穿至舰尾，跑道后方可见四条拦阻索；甲板上配备有四个细长的条状电磁弹射器，两个位于左舷，另两个位于舰首，每个弹射器后方都有长方形的尾流挡液板。"
+      }
+    ]
+  },
+  {
+    "id": "identity_74",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_094.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前端呈酒瓶状，中部为规则方形，尾部左侧有缺角；舰岛位于右舷偏后方且结构紧凑，没有烟囱；甲板上可见四部飞机升降机，一部位于左舷后部，三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道贯穿舰体，有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_75",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_058.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该航母的飞行甲板呈斜角设计，前部为酒瓶形，中部呈方形，舰尾左后部有缺角；甲板上可见四部飞机升降机，一部位于左舷后部，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从左前贯穿至舰尾，且配备了四条拦阻索；该航母拥有四个细长的条状电磁弹射器，两个位于甲板左舷，另两个位于甲板前部，每个弹射器尾部都有一个长方形尾流挡液板；舰岛位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_76",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_048.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航空母舰，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部甲板有缺角；舰岛位于甲板右舷偏后部，且无烟囱；左舷偏后部、右舷舰岛前方和后方各有一部升降机；甲板上可见贯穿至舰尾的降落跑道，以及四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_77",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_055.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角，前部呈酒瓶形，中部为方形结构，舰尾左后部有缺角；拥有四部飞机升降机，一部位于左舷偏后，三部位于右舷，其中两部在舰岛前方，一部在舰岛后方；舰岛位于右舷偏后，并且作为核动力航母，没有烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_78",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_028.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板为典型的斜角甲板，前部呈酒瓶形，中部为规则方形，舰尾左后部存在缺角；可以观察到四部飞机升降机，一部位于左舷后部，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；飞行甲板上可以看到四条电磁弹射器，两条位于左舷，两条位于舰首；舰岛偏小，位于右舷靠后，且作为核动力航母，未见烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_79",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_023.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，且前部为较宽的酒瓶形，中部呈规则方形，舰尾左后部有缺角；舰岛位于甲板右舷偏后方，无烟囱；甲板上有四部飞机升降机，左舷后部一部，右舷三部，两部位于舰岛前方，一部位于舰岛后方。"
+      }
+    ]
+  },
+  {
+    "id": "identity_80",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_098.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；甲板右舷偏后部有一个较小的舰岛，且无烟囱；甲板上可见四部飞机升降机，左舷偏后有一部，右舷有三部。"
+      }
+    ]
+  },
+  {
+    "id": "identity_81",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_096.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；甲板右舷偏后部有一个较小的舰岛，且没有烟囱；降落跑道从甲板左前方贯穿至尾部，并且有四条拦阻索；甲板上可见四个细长的条状电磁弹射器。"
+      }
+    ]
+  },
+  {
+    "id": "identity_82",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_036.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；舰岛位于甲板右舷偏后方，且没有烟囱；甲板上有四部飞机升降机，一部位于左舷后部，另三部位于右舷，两部在舰岛前方，一部在舰岛后方；一条跑道从甲板左前方贯穿至尾部，跑道后方有四条拦阻索；甲板左舷和前部各有两个细长的条状电磁弹射器，每个弹射器后方都有一个长方形的尾流挡液板。"
+      }
+    ]
+  },
+  {
+    "id": "identity_83",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_017.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其拥有斜角飞行甲板，甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；甲板上可见四部飞机升降机，一部位于左舷偏后，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从左前方延伸至舰尾，并在跑道后方设置了四条拦阻索；四个细长的条状电磁弹射器清晰可见，两个位于甲板左舷，两个位于甲板前部，每个弹射器尾部都有一个长方形尾流挡液板；舰岛偏小，位于右舷偏后，且作为核动力航母，无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_84",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_089.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈酒瓶形，中部为方形结构，尾部左舷有缺角；拥有四部飞机升降机，左舷后部有一部，右舷有三部，两部位于舰岛前方，一部位于舰岛后方；舰岛位于右舷偏后，且为核动力航母，无烟囱；甲板上有四条细长的弹射器，两条位于舰首，两条位于左舷。"
+      }
+    ]
+  },
+  {
+    "id": "identity_85",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_031.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部为酒瓶形，中部呈方形，舰尾左后部有缺角；甲板右舷偏后部可见较小的舰岛，且无烟囱；甲板上有四部飞机升降机，左舷后部有一部，右舷有三部，两部在舰岛前方，一部在舰岛后方；甲板可见从左前贯穿至舰尾的降落跑道和四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_86",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_091.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角，前部为酒瓶形，中部呈规则方形，舰尾左后部有缺角；配备了四部飞机升降机，左舷后部一部，右舷三部；降落跑道从甲板左前方延伸至尾部，并可见四条拦阻索；甲板上可见四个细长的电磁弹射器；舰岛位于右舷偏后，且作为核动力航母，无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_87",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_041.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角，前部呈酒瓶形，中部呈方形，舰尾左后部有缺角；右舷偏后方可见较小的舰岛，且无烟囱；甲板左舷偏后部有一部升降机，右舷有三部升降机，两部位于舰岛前方，一部位于舰岛后方；降落跑道从甲板左前方贯穿至尾部，可见四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_88",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_013.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有以下特征：飞行甲板呈斜角，前端呈酒瓶状，中部为方形，舰尾左后方有缺角；舰岛位于右舷偏后，无烟囱；甲板上可见四部升降机，左舷后部一部，右舷三部；降落跑道自左前贯穿至舰尾，可见拦阻索；甲板前部和左舷各有两个条状电磁弹射器，弹射器后方有长方形挡液板。"
+      }
+    ]
+  },
+  {
+    "id": "identity_89",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_059.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角，前部近似酒瓶形，中部为方形；拥有四部飞机升降机，左舷后部一部，右舷三部；舰岛位于右舷偏后方，且无烟囱；飞行甲板上有四条细长的弹射器，两条位于左舷，两条位于舰首。"
+      }
+    ]
+  },
+  {
+    "id": "identity_90",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_025.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；在右舷偏后部有一个较小的舰岛，且无烟囱；甲板上可见贯穿的降落跑道；左舷偏后部和右舷各有飞机升降机。"
+      }
+    ]
+  },
+  {
+    "id": "identity_91",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_047.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为该舰拥有斜角飞行甲板，前部呈酒瓶状，中部为规则方形，尾部左侧有缺角；甲板右舷后部可见较小的舰岛，且作为核动力航母，未见烟囱；甲板上可见贯穿舰尾的降落跑道，以及四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_92",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_076.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部为规则方形，舰尾左后部有缺角；拥有四部飞机升降机，一部位于甲板左舷偏后部，其余三部位于右舷；甲板上可见四条电磁弹射器，其中两条位于左舷，两条位于舰首；降落跑道贯穿舰体，尾部有四条拦阻索；舰岛偏小，位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_93",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_024.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈斜角设计，前部呈酒瓶形，中部为规则方形，舰尾左后部存在缺角；舰岛偏小，位于右舷偏后部，且无烟囱；甲板上可见四部飞机升降机，其中一部位于左舷后部，其余三部位于右舷，两部在舰岛前方，一部在舰岛后方；降落跑道从左前方贯穿至舰尾，并设有四条拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_94",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_014.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；舰岛偏小，位于甲板右舷偏后部，且无烟囱；甲板上可见四部飞机升降机，左舷后部有一部，右舷有三部，两部位于舰岛前方，一部位于舰岛后方；降落跑道从甲板左前方贯穿至尾部，且能看到跑道后方的拦阻索。"
+      }
+    ]
+  },
+  {
+    "id": "identity_95",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_067.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具备以下典型特征：飞行甲板呈斜角设计，前部呈酒瓶形，中部为方形结构，舰尾左后部有缺角；降落跑道从甲板左前方贯穿至尾部，并设有四条拦阻索；在甲板右舷偏后部可见小型舰岛，且作为核动力航母，无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_96",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_063.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部甲板有缺角；拥有四部飞机升降机，一部位于左舷后部，三部位于右舷；甲板上有四条细长的条状电磁弹射器，两条位于左舷，两条位于舰首，每条弹射器尾部都有长方形的尾流挡液板；降落跑道从甲板左前方贯穿至尾部，且能看到跑道后方的四条拦阻索；舰岛偏小，位于甲板右舷偏后部，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_97",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_044.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角飞行甲板前部呈酒瓶形，中部呈规则方形，舰尾左后部有缺角；甲板右舷偏后部可见较小舰岛，且无烟囱；降落跑道从甲板左前方贯穿至尾部，并能观察到四条拦阻索；甲板上可见四部飞机升降机，一部位于左舷偏后，其余三部位于右舷。"
+      }
+    ]
+  },
+  {
+    "id": "identity_98",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_004.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其飞行甲板呈典型的斜角设计，前部为近似酒瓶形，中部为规则方形，舰尾左后部有缺角；四个飞机升降机清晰可见，左舷后部有一个，右舷有三个，两部位于舰岛前方，一部位于舰岛后方；舰岛位于甲板右舷偏后，且作为核动力航母，没有烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_99",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_065.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其具有斜角甲板，甲板前部呈酒瓶形，中部为方形，舰尾左后部有缺角；拥有四部飞机升降机，左舷后部一部，右舷三部，其中两部位于舰岛前方，一部位于舰岛后方；甲板上有四条细长的电磁弹射器，两条位于左舷，两条位于舰首；舰岛位于右舷偏后，且无烟囱。"
+      }
+    ]
+  },
+  {
+    "id": "identity_100",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "请从专家的角度识别图像中的舰艇: <|vision_start|>/home/xd/MLLM/wjh/data/images/resized/尼米兹级航母_099.jpg<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "这是一艘尼米兹级航母，因为其斜角甲板前部呈酒瓶形，中部呈方形，舰尾左后部有缺角；甲板上有四部飞机升降机，左舷后部一部，右舷三部；有四条细长的电磁弹射器，两条位于左舷，两条位于舰首；降落跑道从左前贯穿至舰尾，并设有四条拦阻索；右舷偏后可见小型舰岛，并且作为核动力航母，没有烟囱。"
+      }
+    ]
+  }
+]
